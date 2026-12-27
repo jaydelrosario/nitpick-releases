@@ -1,12 +1,23 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
-<channel>
-<title>Nitpick updates</title>
-<sparkle:bundleIdentifier>app.anchor.Anchor</sparkle:bundleIdentifier>
-<language>en</language>
-</channel>
+    <channel>
+        <title>Nitpick</title>
+        <sparkle:bundleIdentifier>app.anchor.Anchor</sparkle:bundleIdentifier>
+        <item>
+            <title>0.5.0</title>
+            <pubDate>Sun, 27 Dec 2026 12:08:40 -0500</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>Nitpick now checks for signed updates from Settings. Automatic checks are optional.</p>
+<ul><li>Preview shortcuts as you hover over window positions.</li><li>Learn Shift-drag snapping with a guided demo.</li><li>See which displays a saved layout needs before restoring or updating it.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/jaydelrosario/nitpick-releases/releases/download/v0.5.0/Nitpick-0.5.0-5.dmg" length="2432957" type="application/octet-stream" sparkle:edSignature="UWNeo63ARGEVm/VTmOBLdPABH+CgSMxVoWU+GVqZixXOX2mTjgxcuzBvT+g2odKzUOOIzKFNzhky6ayntHIpDw=="></enclosure>
+        </item>
+    </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mXNrhdNoHqlG4MOW80f/lHW+WdS0GaPyilJy4sAXBZm7/H8Hrg5xkb6dzTEYfjvydFbNyxX9ME5Bl0Il2Eh/Bw==
-length: 532
+edSignature: S7hW844dUEGBoydRiFUs/+vlHsKQBRX0NWnwsKukAX5jkEIidPfvHLZMCfJcaadeWDjZcGjCqm6YlolEWRU7CQ==
+length: 1562
 -->
